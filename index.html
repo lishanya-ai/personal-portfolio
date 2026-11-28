@@ -3,71 +3,234 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
+    <title>Lishanya S | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-   <center>
-    <h1>Lishanya</h1>
-    <h3>Aspiring Full Stack Developer</h3>
-    <p>Hello! Iam Lishanya, a B.Tech Artificial intelligence and data science student</p>
-    <p>I am passionate Full stack development and cyber security</p>
-    <hr>
-    <h2>About me</h2>
-    <p>🎓B.Tech AI&DS Student</p>
-    <p>💻Passionate about Web development</p>
-    <p>🚀Future Full stack Develpoer</p>
-    <hr>
-    <h2>Skills</h2>
-        <p>Microsoft Word</p>
-       <p> Microsft Excel</p>
-        <p>Microsoft Powerpoint</p>
-        <p>HTML</p>
-        <p>Problem Solving</p>
-        <p>C Programming</p>
-        <p>C++ Programming</p>
-    
-        <hr>
-        <h2>currently learning</h2>
-        <p>Full stack development</p>
-            <p>Git & GitHub</p>
-        <hr>
-        <h2>Certifications</h2>
-       <p>MongoDB - MongoDB basics for students</p>
-       <p>MongoDB - AI and Innovation:How MongoDB Enables a Resilient AI</p>
-       <p>MongoDB - AI Agents with MongoDB</p>
-       <p>MongoDB - Vector Search Fundamentals</p>
-       <p>MongoDB - RAG with MongoDB</p>
-       <p>MongoDB - Schema Patterns and Anti-patterns</p>
-       <p>MongoDB - Relational to Document Model</p>
-       <p>MongoDB - Voyage AI with MongoDB</p>
-       <p>MongoDB - Memory for AI Applications</p>
-       <p>CISCO - HTML Essentials certificate</p>
-       <p>CISCO - CSS Essentials certificate
-    <p>Microsoft word Certifications</p>
-        <p>Microsoft excel Certifications</p>
-        <p>Microsoft powerpoint Certifications</p>
-        <p>HP LIFE -Critical Thinking in the AI era</p>
-       <p>HP LIFE - Effective Presentations</p>
-       <h2>Badges</h2>
-       <p>CISCO - HTML Essentials Badge</p>
-       <p>CISCO - CSS Essentials Badge</p>
-        <h2>Projects</h2>
-            <p>Personal Portfolio Website(in progress)</p>
-       <p> Recipe Website(HTML & CSS)</p>
-       <p>Personal Portfolio Website (In Progress)</p>
 
-<p><a href="https://lishanya-ai.github.io/recipe-website/" target="_blank">
-Recipe Website (HTML & CSS)
-</a></p>
-        
-        <hr>
-        <h2>Contact</h2>
-        <p>📧 Email:lishanya12351@gmail.com</p>
-        <p>📍Location:Tamil Nadu,India</p>
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Lishanya.S</h2>
 
-    
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-      
-   </center> 
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Lishanya S.</span></h1>
+
+            <h2>Artificial Intelligence and data science student</h2>
+
+            <p>
+                Aspiring Full Stack Developer and Data Science Enthusiast.
+                I love learning new technologies and creating creative
+                projects through coding.
+            </p>
+
+            <a href="#projects" class="btn">Explore My Work</a>
+        </div>
+
+        <div class="profile-container">
+            <img src="profile.jpg.jpeg" alt="Lishanya Profile Photo">
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                Hello! I'm Lishanya S,Artificial Intelligence and data science student 
+                at Knowledge Institute of Technology, Salem.
+
+                I am interested in Full Stack Development and
+                Data Science. I enjoy developing websites,
+                exploring new technologies and improving my
+                programming skills.
+
+                My goal is to become a skilled developer and
+                build useful real-world applications.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Page Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Page Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Basic Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C++</h3>
+                <p>Programming</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="myntra.jpg.jpeg" alt="Myntra Website Project">
+                <h3>Myntra Website</h3>
+                <p>
+                    A shopping website interface created
+                    using HTML.
+                </p>
+                <span>HTML</span>
+            </div>
+
+            <div class="project-card">
+                <img src="restaurant.jpg.jpeg" alt="Restaurant Website">
+                <h3>Restaurant Website</h3>
+                <p>
+                    A simple and attractive restaurant
+                    website designed using HTML and CSS.
+                </p>
+                <span>HTML & CSS</span>
+            </div>
+
+            <div class="certificate-card">
+                <img src="nptel.jpg.jpeg" alt="NPTEL Certificate">
+                <h3>NPTEL Certification</h3>
+                <p>
+                    Online Course Certification
+                </p>
+                <a href="nptel.jpg.jpeg" target="_blank">View Certificate
+               
+            </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section">
+        <h2 class="section-title">My Certificates</h2>
+
+        <div class="certificates-container">
+
+            <div class="certificate-card">
+                <img src="html.jpg.jpeg" alt="HTML Certificate">
+                <h3>HTML Certificate</h3>
+                <a href="html.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certificate-card">
+                <img src="css.jpg.jpeg" alt="CSS Certificate">
+                <h3>CSS Certificate</h3>
+                <a href="css.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certificate-card">
+                <img src="mongodb.jpg.jpeg" alt="MongoDB Certificate">
+                <h3>MongoDB Certificate</h3>
+                <a href="mongodb.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certificate-card">
+                <img src="hplife.jpg.jpeg" alt="HP LIFE Certificate">
+                <h3>HP LIFE Certificate</h3>
+                <a href="hplife.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certificate-card">
+                <img src="cybersecurity.jpg.jpeg" alt="Cybersecurity Internship Certificate">
+                <h3>Cybersecurity Internship</h3>
+                <a href="cybersecurity.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+            <div class="certificate-card">
+                <img src="autodesk.jpg.jpeg" alt="Autodesk Certificate">
+                <h3>Autodesk Certificate</h3>
+                <a href="autodesk.jpg.jpeg" target="_blank">View Certificate</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-content">
+            <p>Let's connect and explore new opportunities!</p>
+
+            <p>
+                Email:
+                <a href="mailto:lishanya12351@gmail.com">
+                    lishanya12351@gmail.com
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/lishanya-s-6a59993b2/"
+                   target="_blank">
+                    Visit My LinkedIn
+                </a>
+            </p>
+
+            
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Lishanya S. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
